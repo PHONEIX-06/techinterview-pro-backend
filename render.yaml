@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: techinterview-pro-backend
+    env: node
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: GEMINI_API_KEY
+        value: AIzaSyCvS5vKzCFFnuD_RpZGzlaQ3pxdE1pQmsc
+      - key: PORT
+        value: 3001
